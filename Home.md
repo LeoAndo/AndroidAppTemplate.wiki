@@ -1,1 +1,1 @@
-a
+# STEP1: [Change Application id](https://github.com/LeoAndo/AndroidAppTemplate/pull/76/)
