@@ -1,1 +1,2 @@
-Welcome to the AndroidAppTemplate wiki!
+https://github.com/LeoAndo/AndroidGithubSearch<br>
+のコードをベースにテンプレートを作成した。
