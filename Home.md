@@ -1,1 +1,21 @@
 # STEP1: [Change Application id](https://github.com/LeoAndo/AndroidAppTemplate/pull/76/)
+
+# STEP2: [create release.keystore](https://developer.android.com/studio/publish/app-signing?hl=ja#generate-key)
+
+please spec file name is `release.keystore`.<br>
+please put `release.keystore` at Project Root Directory.
+
+# STEP3: create repository secrets
+
+<img width="1179" alt="スクリーンショット 2023-03-05 18 55 11" src="https://user-images.githubusercontent.com/16476224/222953599-0bcc6e3d-ae91-4f21-a305-7e06394a141c.png">
+
+`ANDROID_STORE_BASE64` value is this command result
+```
+cat release.keystore | base64
+```
+repository secrets value used Github Action CI /CD.
+
+
+# STEP4: Run App
+
+<img width="437" alt="スクリーンショット 2023-03-05 19 00 37" src="https://user-images.githubusercontent.com/16476224/222953784-33340c4b-0d6c-4e86-9ce5-0c14b58eba74.png">
