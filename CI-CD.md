@@ -11,3 +11,5 @@ ex: https://github.com/LeoAndo/AndroidAppTemplate/actions/runs/4335438299<br>
 ## [CD](https://github.com/LeoAndo/AndroidAppTemplate/blob/develop/.github/workflows/release.yml)
 [tag](https://github.com/LeoAndo/AndroidAppTemplate/tags) の新規作成をトリガーにリリース署名されたapkとaabファイルを作成しAssetsとして公開されます。<br>
 ex: https://github.com/LeoAndo/AndroidAppTemplate/releases/tag/v1.0.2
+
+<img width="293" alt="スクリーンショット 2023-03-05 19 04 17" src="https://user-images.githubusercontent.com/16476224/222953953-b2e1dbf9-cac1-4bc1-939d-daf7f284a791.png">
