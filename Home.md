@@ -1,4 +1,5 @@
-# STEP1: [Change Application id](https://github.com/LeoAndo/AndroidAppTemplate/pull/76/)
+# STEP1: Change Application id
+example: https://github.com/LeoAndo/AndroidAppTemplate/pull/76/
 
 # STEP2: [create release.keystore](https://developer.android.com/studio/publish/app-signing?hl=ja#generate-key)
 
