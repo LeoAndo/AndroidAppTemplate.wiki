@@ -3,8 +3,8 @@ example: https://github.com/LeoAndo/AndroidAppTemplate/pull/76/
 
 # STEP2: [create release.keystore](https://developer.android.com/studio/publish/app-signing?hl=ja#generate-key)
 
-please spec file name is `release.keystore`.<br>
-please put `release.keystore` at Project Root Directory.
+please spec file name is `release.keystore`.**(required)**<br>
+please put `release.keystore` at Project Root Directory. **(Optional)** <br>
 
 # STEP3: create repository secrets
 
